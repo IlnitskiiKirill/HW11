@@ -9,13 +9,11 @@ public class Main {
         String lastName = "Ivanov";
         String fullName1 = lastName + " " + firstName + " " + middleName;
         System.out.println("Ф. И. О. сотрудника — " + fullName1);
-
         // Задача 2
         System.out.println("Задача №2");
         String fullName2 = "Ivanov Ivan Ivanovich";
         String upperCaseFullName = fullName2.toUpperCase();
         System.out.println("Данные Ф. И. О. сотрудника для заполнения отчета — " + upperCaseFullName);
-
         // Задача 3
         System.out.println("Задача №3");
         String fullName3 = "Иванов Семён Семёнович";
